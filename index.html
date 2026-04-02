@@ -3,90 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EduConnect - Educational Forum & Counseling Platform</title>
-    <!-- Bootstrap CSS -->
+    <title>HTML Practice Project</title>
+    <meta name="description" content="A clean HTML practice landing page showcasing semantic sections, cards, and a simple learning-focused structure.">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <!-- Custom CSS -->
-    <link href="styles.css" rel="stylesheet">
+    <style>
+      body {
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top, rgba(59,130,246,0.12), transparent 30%),
+          radial-gradient(circle at right, rgba(16,185,129,0.10), transparent 28%),
+          #08111f;
+        color: #e2e8f0;
+        font-family: Inter, system-ui, sans-serif;
+      }
+      .shell { max-width: 1120px; margin: 0 auto; padding: 32px 16px 48px; }
+      .hero, .panel {
+        background: rgba(15,23,42,0.82);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 24px;
+        backdrop-filter: blur(18px);
+        box-shadow: 0 24px 70px rgba(0,0,0,0.4);
+      }
+      .hero { padding: 2rem; margin-top: 8px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 1rem; align-items: center; }
+      .eyebrow { display:inline-flex; gap:.5rem; align-items:center; padding:.35rem .8rem; border-radius:999px; background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.18); color:#93c5fd; font:700 .72rem/1 'Syne',sans-serif; letter-spacing:.08em; text-transform:uppercase; margin-bottom:1rem; }
+      h1, h2, h3 { font-family: 'Syne', sans-serif; color:#f8fafc; }
+      .hero h1 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; margin-bottom: .8rem; }
+      .hero p { color:#b1bed1; line-height:1.7; }
+      .panel { padding: 1rem; }
+      .meta-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; }
+      .meta { padding:1rem; border-radius:18px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); }
+      .meta strong { display:block; color:#fff; font:800 1rem 'Syne',sans-serif; }
+      .meta span { color:#94a3b8; font-size:.82rem; }
+      .showcase { margin-top: 1.5rem; }
+      .card { background: rgba(15,23,42,0.82) !important; border: 1px solid rgba(255,255,255,0.08) !important; color: #e2e8f0; }
+      .card p { color:#cbd5e1; }
+      .btn-primary { background:#0ea5e9; border-color:#0ea5e9; }
+      .btn-primary:hover { background:#0284c7; border-color:#0284c7; }
+      footer { text-align:center; color:#94a3b8; padding: 2rem 0 0; }
+      @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } .meta-grid { grid-template-columns: 1fr; } }
+    </style>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#"><i class="fas fa-graduation-cap me-2"></i>EduConnect</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Forum</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Counseling</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
-                    <li class="nav-item"><a class="nav-link btn btn-outline-light ms-2" href="#">Sign Up</a></li>
-                </ul>
-            </div>
+    <div class="shell">
+      <section class="hero">
+        <div>
+          <div class="eyebrow">HTML PRACTICE · SEMANTIC LAYOUT</div>
+          <h1>HTML Practice Project</h1>
+          <p>A lightweight practice page for semantic sections, responsive cards, and clean structure. This is intentionally simple and focused on markup fundamentals.</p>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero-section text-center py-5">
-        <div class="container">
-            <h1 class="display-4">Welcome to EduConnect</h1>
-            <p class="lead">Connect, Learn, and Grow with our Educational Community</p>
-            <div>
-                <a href="#featured-posts" class="btn btn-primary">Explore Posts</a>
-                <a href="#quick-links" class="btn btn-secondary">Quick Links</a>
-            </div>
+        <div class="panel">
+          <div class="meta-grid">
+            <div class="meta"><strong>Semantic</strong><span>Header, main, footer</span></div>
+            <div class="meta"><strong>Responsive</strong><span>Bootstrap grid</span></div>
+            <div class="meta"><strong>Focused</strong><span>Practice-first layout</span></div>
+          </div>
         </div>
-    </header>
+      </section>
 
-    <main class="container my-5">
-        <!-- Featured Posts -->
-        <section id="featured-posts" class="text-center">
-            <h2>Featured Posts</h2>
-            <div class="row">
+      <main class="showcase">
+        <section id="featured-posts" class="text-center py-5">
+            <h2>Practice Sections</h2>
+            <div class="row g-4 mt-1">
                 <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">The Future of Online Learning</h5>
-                            <p>Explore the latest trends in e-learning...</p>
-                            <a href="#" class="btn btn-primary">Read More</a>
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Semantic Headings</h5>
+                            <p>Use clear heading levels and sections to structure content in a readable way.</p>
+                            <a href="https://github.com/AliShah1029384756/html-practice-project" class="btn btn-primary">Source Repo</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">Effective Study Techniques</h5>
-                            <p>Discover proven methods to enhance learning...</p>
-                            <a href="#" class="btn btn-primary">Read More</a>
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Cards & Layout</h5>
+                            <p>Practice responsive Bootstrap cards, spacing, and content grouping patterns.</p>
+                            <a href="https://alishah1029384756.github.io/html-practice-project/" class="btn btn-primary">Live Page</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-4">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">Career Guidance for Students</h5>
-                            <p>Expert advice on choosing the right career...</p>
-                            <a href="#" class="btn btn-primary">Read More</a>
+                    <div class="card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Clean Presentation</h5>
+                            <p>Keep the UI focused, accessible, and easy to adapt for future demos.</p>
+                            <a href="https://alishah1029384756.github.io/AliShah1029384756/sites.html" class="btn btn-primary">Portfolio Sites</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    </main>
+      </main>
 
-    <!-- Footer -->
-    <footer class="text-center py-4 bg-dark text-light">
-        <p>&copy; 2023 EduConnect. All rights reserved.</p>
-    </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Custom JS -->
-    <script src="script.js"></script>
+      <footer>
+        <p>&copy; 2026 Ali Shah | HTML practice and layout fundamentals</p>
+      </footer>
+    </div>
 </body>
 </html>
