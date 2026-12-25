@@ -1,1 +1,1 @@
-Beginner-friendly web development project built with HTML, CSS, and JavaScript, focused on clean structure, responsive design, and practical learning outcomes.
+Beginner-friendly web development practice page built with HTML and CSS, focused on semantic structure, responsive layout, and practical learning outcomes. The current page does not include application JavaScript.
